@@ -9,3 +9,4 @@ You can create multiple portfolios for different purposes (e.g., ownership struc
 How you group units into properties, properties into holdings, and holdings into portfolios is entirely up to you.
 
 **Financial reporting** will reflect the structure you define.
+
