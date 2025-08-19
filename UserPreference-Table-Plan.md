@@ -1,5 +1,3 @@
-# 🧩 UserPreference Table Plan
-
 ## Overview
 The `UserPreference` table stores customizable settings for each user in a flexible, scalable way. It uses a **key-value pair model**, allowing each user to have zero or more preferences, with each preference uniquely identified by a combination of the user's ID and the preference key.
 
