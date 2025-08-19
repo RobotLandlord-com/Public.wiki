@@ -17,7 +17,7 @@ By owning their own card, the invited person can keep their contact information 
   - *(Additional fields coming soon)*
 - At this stage, the contact card is **not yet linked** to a user account.
 
-### 2. **Invite Sent**
+### 2. **Authorized User Sends Invite**
 - The system sends an email invitation to the address provided.
 - The email includes a link to **sign up or log in**.
 
